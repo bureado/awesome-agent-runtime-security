@@ -252,6 +252,7 @@ Specs, proposals, reference implementations, extensions and protocols to give ag
   - [DNS-AID](https://github.com/infobloxopen/dns-aid-core) ([IETF draft-dnsaid](https://datatracker.ietf.org/doc/draft-mozleywilliams-dnsop-dnsaid/))
   - [ZTDNAID](https://datatracker.ietf.org/doc/draft-brooks-ztdnaid-new/) (URI scheme for cryptographically verifiable Zero-Trust Digital DNA Identifiers; hash-based, trust-registry-resolvable, SCITT-aligned)
   - [DAWN](https://datatracker.ietf.org/doc/draft-king-dawn-requirements/)
+- Signed discovery metadata: [A2A Agent Card signing](https://a2a-protocol.org/v1.0.0/specification/#84-agent-card-signing). [AgentCollusion Scanner Core](https://github.com/agentcollusion/agent-card-scanner-core) can check supported JWS signatures against a caller-supplied JWKS. This verifies card integrity under the selected key, not workload identity or permission to act.
 - Research and frameworks:
   - [Agent Access Model (AAM)](https://blog.cloudflare.com/the-agent-access-model/) — reference architecture combining short-lived task-scoped sender-constrained credentials, authorization of frozen request representations, independent harness and network mediation, and a monotonic Trust Ratchet that can only remove capabilities before protected data is released; also identifies authorization provenance through shared context and caches as the unresolved multiplayer-access problem.
   - [Inter-Agent Trust Models](https://arxiv.org/abs/2511.03434)
