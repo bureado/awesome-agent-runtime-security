@@ -270,6 +270,7 @@ Specs, proposals, reference implementations, extensions and protocols to give ag
   - [Intent-Based Access Control for Agentic AI](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0330/Documents/Ward%20Duchamps.pdf)
   - [ZeroID](https://github.com/highflame-ai/zeroid)
   - [Vega (Microsoft Research)](https://www.microsoft.com/en-us/research/blog/vega-zero-knowledge-proofs-for-digital-identity-in-the-age-of-ai/)
+- [trstctl agent delegation](https://github.com/ctlplne/trstctl/blob/main/docs/features/agent-delegation.md) — A signer checks that every delegation narrows or preserves the parent’s permissions before issuing a short-lived credential.
 - Forums and working groups: [DIF Trusted Agents WG](https://identity.foundation/working-groups/trusted-agents.html), [DIF TAAWG Mailing List](https://lists.identity.foundation/g/taawg)
 - Also worth noting: [Progressive Authentication](https://github.com/dickhardt/agent-auth), [Capability Negotiation](https://arxiv.org/abs/2506.13590), [EAM-SQL Safety Envelopes](https://openreview.net/forum?id=7c1S9NWmq5), [Permission Protocol](https://github.com/permission-protocol/docs)
 
