@@ -219,6 +219,7 @@ Projects and technologies that separate (isolate) credentials and tokens from th
 | [authproxy](https://github.com/rmorlok/authproxy) | proxy, credential-injection, OAuth2, audit | Embeddable open-source iPaaS HTTP proxy: application sends requests without credentials, authproxy injects the appropriate auth (OAuth2 bearer, API key), auto-refreshes expired tokens, logs every request for auditability. Declarative YAML connector definitions, pre-built admin UI, connector marketplace. |
 | [LEASH](https://github.com/vettid/LEASH) | MCP, vault, action-execution, zero-exposure, connection-contracts | Proposed companion standard to MCP for secret handling. Vault executes operations on the agent's behalf using secrets and returns only results. Platform-bound credentials + binary attestation of the connector process. |
 
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | pre-commit, diff, hooks, MCP | Local CLI and MCP server with a staged-diff secret scanner; returns a `{ blocked, reason }` verdict so an agent can act on the result before a commit. Also carries a destructive-command gate and mutation checks for the tests around changed code. |
 **Other secret management tools of potential interest** include: [sops](https://github.com/getsops/sops), [fnox](https://github.com/jdx/fnox), [dotenvx](https://dotenvx.com/), [varlock](https://varlock.dev/), and [envio](https://github.com/humblepenguinn/envio).
 
 ## Agent Identity & Credentials
